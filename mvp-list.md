@@ -1,6 +1,6 @@
 Welcome to the Symposia wiki!
 
-**# 1. Hosting on Heroku**
+** 1. Hosting on Heroku**
 **# 2. New account creation, login, and guest/demo login (1 day)**
     - Users can sign up, sign in, log out
     - Users can use a demo login to try the site
