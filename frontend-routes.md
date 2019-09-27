@@ -35,7 +35,7 @@ The following routes, defined in App, will render components between NavBar and 
     * DocumentIndexItem
 * /:user_id/projects/:project_id/documents/:id 
   * DocumentShow
-* :user_id/circles/ --pings created on CircleShow page?
+* :user_id/circles/ (?pings created on CircleShow page?)
   * CircleShow
 
 
