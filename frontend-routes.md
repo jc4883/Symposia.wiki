@@ -1,5 +1,5 @@
-*Root
-   *App
-   *NavBar
-(main component goes here)
-*Footer
+* Root
+* * App
+* * * NavBar
+* * * (main component goes here)
+* * * Footer
