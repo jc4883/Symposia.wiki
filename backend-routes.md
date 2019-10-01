@@ -9,6 +9,8 @@
     *GET /api/:user_id/projects
     *GET /api/:user_id/projects/:id
     *POST /api/:user_id/projects
+    *PATCH /api/:user_id/projects/:id
+    *DELETE /api/:user_id/projects/:id
 
 # TODO SET   --- In BaseCamp, "projects" is replaced with "buckets"
     *GET /api/:user_id/projects/:project_id/todo_sets/:id
