@@ -18,8 +18,8 @@ The following routes, defined in App, will render components between NavBar and 
   * ProjectIndex
     * ProjectIndexItem
 * /:user_id/projects/:project_id/todo_lists/:id
-  * Todo_listIndex
-    * Todo_listIndexItem
+  * TodoListIndex
+    * TodoListIndexItem
   * TodoForm(?Create form on todo_list page?)
 * /:user_id/projects/:project_id/todos/:id 
   * TodoForm(?)
@@ -29,7 +29,8 @@ The following routes, defined in App, will render components between NavBar and 
 * /:user_id/projects/:project_id/messages/:id 
   * MessageShow
 * /:user_id/projects/:project_id/schedules/:id
-  * ???
+  * Calendar
+  * CreateEventForm
 * /:user_id/projects/:project_id/vaults/:id
   * DocumentIndex
     * DocumentIndexItem
@@ -37,5 +38,3 @@ The following routes, defined in App, will render components between NavBar and 
   * DocumentShow
 * :user_id/circles/ (?pings created on CircleShow page?)
   * CircleShow
-
-
